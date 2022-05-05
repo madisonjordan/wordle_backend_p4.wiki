@@ -51,6 +51,7 @@ If main or the master branch has changes you'd like to merge into your local bra
 
 
 ---
+## Git Command List
 
 ### `checkout` - Switch to  already created branches
 `git checkout main` to switch to the `main` branch.
