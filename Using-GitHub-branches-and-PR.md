@@ -42,7 +42,7 @@ _Tip: commit often to your branch and push so people can see what you are doing_
 2. Once you have merged your local branch into the `<master-feature>`, you can delete your local copy (optional) and `checkout` a new copy of the `<master-feature>` branch you want to work on. 
 
 
-**_Then repeat the above Workflow steps to create a new local branch for the next function/issue you are working on and create a new PR when you are done._**
+**_Then repeat the above Workflow steps to (1) create a new local branch for the next function/issue you are working on and (2) create a new PR when you are done._**
 
 ***
 
