@@ -19,6 +19,11 @@ The general process goes as follows:
 
 4. develop as you would normally on your personal branch
 
+   - _make changes to code_
+   - `git add .`
+   - `git commit -m "commit message here"`
+   - `git push` to push to your remote branch of the same name on GitHub. 
+
 5. commit often to your branch and push so people can see what you are doing
 
 6. when you are reasonably sure the code is working, create a PR (on GitHub) from your branch into the master feature branch you are working on. `<master-feature> <- <your-branch>` at top
