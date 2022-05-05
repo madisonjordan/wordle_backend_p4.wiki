@@ -24,7 +24,7 @@ The general process goes as follows:
 4. develop as you would normally on your personal branch
 
    - _make changes to code_
-   - `git add .`
+   - `git add .`  _adds all files from your current directory, including those in sub-directories_
    - `git commit -m "commit message here"`
    - `git push` to push to your remote branch of the same name on GitHub. 
 
