@@ -6,7 +6,7 @@ When feature branches (`<master-feature>`) are complete, that feature can be pus
 ## Workflow
 The general process goes as follows:
 
-### On your local machine
+### Step 1 - Develop On your local machine
 1. clone the repo
 
     `git clone <repo>`
@@ -30,7 +30,7 @@ The general process goes as follows:
 
 _Tip: commit often to your branch and push so people can see what you are doing_
 
-### On Github
+### Step 2 - Pull Requests (PRs) on Github
 **When you are reasonably sure the code for the function you are implementing is working:**
 
 1. create a PR (on GitHub) from your branch into the master feature branch you are working on. `<master-feature> <- <your-branch>` at top
