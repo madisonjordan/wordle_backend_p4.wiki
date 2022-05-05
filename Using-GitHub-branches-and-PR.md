@@ -5,6 +5,8 @@ When feature branches (`<master-feature>`) are complete, that feature can be pus
 
 ## Workflow
 The general process goes as follows:
+
+### On your local machine
 1. clone the repo
 
     `git clone <repo>`
@@ -24,17 +26,19 @@ The general process goes as follows:
    - `git commit -m "commit message here"`
    - `git push` to push to your remote branch of the same name on GitHub. 
 
-5. commit often to your branch and push so people can see what you are doing
+_Tip: commit often to your branch and push so people can see what you are doing_
 
-6. when you are reasonably sure the code is working, create a PR (on GitHub) from your branch into the master feature branch you are working on. `<master-feature> <- <your-branch>` at top
+### On Github
+**When you are reasonably sure the code is working:**
 
+1. create a PR (on GitHub) from your branch into the master feature branch you are working on. `<master-feature> <- <your-branch>` at top
 
     _Note: If you aren't sure about your code you can create a PR or draft PR and someone can easily review the changes you've made._
 
-7. Once you have merged your local branch into the `<master-feature>`, you can delete your local copy (optional) and `checkout` a new copy of the `<master-feature>` branch you want to work on. 
+2. Once you have merged your local branch into the `<master-feature>`, you can delete your local copy (optional) and `checkout` a new copy of the `<master-feature>` branch you want to work on. 
 
-    Then repeat the above steps to create a new local branch for the next function/issue you are working on and create a new PR when you are done. 
 
+**_Then repeat the above Workflow steps to create a new local branch for the next function/issue you are working on and create a new PR when you are done._**
 
 ***
 
