@@ -11,6 +11,8 @@ The general process goes as follows:
 
     `git clone <repo>`
 
+     _Skip if you have already cloned the repo_
+
 2. switch to the master branch you'd like to work on
 
     `git checkout <master-feature>`
