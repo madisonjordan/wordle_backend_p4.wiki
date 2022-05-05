@@ -29,7 +29,7 @@ The general process goes as follows:
 _Tip: commit often to your branch and push so people can see what you are doing_
 
 ### On Github
-**When you are reasonably sure the code is working:**
+**When you are reasonably sure the code for the function you are implementing is working:**
 
 1. create a PR (on GitHub) from your branch into the master feature branch you are working on. `<master-feature> <- <your-branch>` at top
 
