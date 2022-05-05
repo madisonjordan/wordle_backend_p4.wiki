@@ -15,9 +15,11 @@ The general process goes as follows:
 
     `git checkout <master-feature>`
 
-3. create (`checkout -b`) your own personal branch from this _(you can make a PR later to merge it into the master feature branch)_
+3. create (`checkout -b`) your own personal branch from this 
 
     `git checkout -b <name>-<short_description>`
+
+    _Note: You can make a PR later to merge it into the master feature branch_
 
 4. develop as you would normally on your personal branch
 
