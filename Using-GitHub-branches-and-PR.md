@@ -50,5 +50,7 @@ If main or the master branch has changes you'd like to merge into your local bra
 - Or `git pull origin <master-feature>` if you want to pull the latest changes from the feature branch to your personal branch.
 
 
+---
+
 ### `checkout` - Switch to  already created branches
 `git checkout main` to switch to the `main` branch.
