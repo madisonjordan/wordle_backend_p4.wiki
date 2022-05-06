@@ -1,5 +1,4 @@
-# Pick a Database Management System
-###### _Note: You can use both at the same time._
+_Note: You can use both at the same time._
 
 
 ## Sqlite (db)
